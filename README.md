@@ -4,9 +4,10 @@
 
 ## 脚本列表
 
-| 脚本 | 说明 | 源码 |
-| --- | --- | --- |
-| 知乎排版（zhihu） | 优化知乎网页端排版，正文宽度自适应浏览器 | [zhihu-typography.user.js](./zhihu-typography.user.js) |
+| 脚本 | 站点 | 说明 | 源码 |
+| --- | --- | --- | --- |
+| 知乎排版（zhihu） | 知乎 | 优化知乎网页端排版，正文宽度自适应浏览器 | [zhihu-typography.user.js](./zhihu-typography.user.js) |
+| 豆包聊天窗口排版自适应 | 豆包 | 让豆包聊天窗口和输入框自适应浏览器宽度，美化消息气泡 | [doubao-layout.user.js](./doubao-layout.user.js) |
 
 > 更多脚本会陆续添加，每个脚本一个独立的 `.user.js` 文件。
 
@@ -19,6 +20,10 @@
 - 知乎排版：
   ```
   https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/zhihu-typography.user.js
+  ```
+- 豆包聊天窗口排版自适应：
+  ```
+  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/doubao-layout.user.js
   ```
 
 ### 方式二：手动安装
@@ -71,11 +76,41 @@
 | `--zh-font-size-search` | CSS 变量 | `22px` | 搜索页正文字号 |
 | `--zh-title-size` | CSS 变量 | `22px` | 标题字号 |
 
+---
+
+# 脚本：豆包聊天窗口排版自适应（doubao-layout）
+
+让豆包的聊天窗口和输入框自适应浏览器宽度，并美化消息气泡样式。
+
+## 匹配页面
+
+- `https://www.doubao.com/*`
+
+## 功能特性
+
+- **聊天窗口自适应**：通过 `--doubao-dynamic-width` 控制宽度，屏幕够宽时最大 2000px，变窄时自动收缩并保留 40px 边距
+- **输入框自适应**：输入框容器与编辑区占满可用宽度
+- **消息气泡美化**：接收/发送消息分别使用不同底色、边框与圆角
+- **消息对齐**：接收消息左对齐并限制最大宽度 95%，发送消息右对齐、按内容自适应宽度
+
+## 自定义配置
+
+| 配置项 | 默认值 | 说明 |
+| --- | --- | --- |
+| `--doubao-dynamic-width` | `min(calc(100vw - 40px), 2000px)` | 聊天区/输入区动态最大宽度 |
+| `--receive-bg-color` | `#E6F4EA` | 接收消息背景色 |
+| `--receive-border-color` | `#B2F0C6` | 接收消息边框色 |
+| `--send-bg-color` | `#F0F8FF` | 发送消息背景色 |
+| `--send-border-color` | `#D6E4FF` | 发送消息边框色 |
+
+---
+
 ## 目录结构
 
 ```
 .
 ├── zhihu-typography.user.js   # 知乎排版脚本
+├── doubao-layout.user.js      # 豆包聊天窗口排版自适应脚本
 ├── README.md                  # 项目说明
 ├── CHANGELOG.md               # 更新记录
 ├── LICENSE                    # MIT 许可证
