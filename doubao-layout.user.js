@@ -3,6 +3,7 @@
 // @namespace    https://github.com/benson0308/tampermonkey-scripts
 // @version      1.0.0
 // @description  让豆包的聊天窗口和输入框自适应浏览器宽度，并美化消息气泡样式。
+// @icon         https://github.com/benson0308/tampermonkey-scripts/blob/main/icon.png?raw=true
 // @author       Benson
 // @homepageURL  https://github.com/benson0308/tampermonkey-scripts
 // @supportURL   https://github.com/benson0308/tampermonkey-scripts/issues

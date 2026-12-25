@@ -4,6 +4,7 @@
 // @version      1.0.0
 // @author       Benson
 // @description  修改知乎排版样式并自适应浏览器宽度
+// @icon         https://github.com/benson0308/tampermonkey-scripts/blob/main/icon.png?raw=true
 // @homepageURL  https://github.com/benson0308/tampermonkey-scripts
 // @supportURL   https://github.com/benson0308/tampermonkey-scripts/issues
 // @downloadURL  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/zhihu-typography.user.js
