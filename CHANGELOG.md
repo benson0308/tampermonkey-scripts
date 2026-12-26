@@ -2,6 +2,10 @@
 
 ## 2026-12-26
 
+### 豆包 & DeepSeek 聊天窗口适配（AIchat-layout）1.3.1
+
+- 脚本文件改名为 `AIchat-layout.user.js`，同步更新 `@downloadURL` / `@updateURL` 与文档中的安装地址
+
 ### 豆包 & DeepSeek 聊天窗口适配（chat-layout）1.3.0
 
 - 脚本更名为 `chat-layout.user.js`，支持站扩展至 `chat.deepseek.com`

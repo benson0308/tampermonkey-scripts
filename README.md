@@ -7,7 +7,7 @@
 | 脚本 | 站点 | 说明 | 源码 |
 | --- | --- | --- | --- |
 | 知乎排版（zhihu） | 知乎 | 优化知乎网页端排版，正文宽度自适应浏览器 | [zhihu-typography.user.js](./zhihu-typography.user.js) |
-| 豆包 & DeepSeek 聊天窗口适配 | 豆包 / DeepSeek | 让豆包和 DeepSeek 聊天窗口、输入框自适应浏览器宽度，美化消息气泡并支持暗色主题 | [chat-layout.user.js](./chat-layout.user.js) |
+| 豆包 & DeepSeek 聊天窗口适配 | 豆包 / DeepSeek | 让豆包和 DeepSeek 聊天窗口、输入框自适应浏览器宽度，美化消息气泡并支持暗色主题 | [AIchat-layout.user.js](./AIchat-layout.user.js) |
 
 > 更多脚本会陆续添加，每个脚本一个独立的 `.user.js` 文件。
 
@@ -23,7 +23,7 @@
   ```
 - 豆包 & DeepSeek 聊天窗口适配：
   ```
-  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/chat-layout.user.js
+  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/AIchat-layout.user.js
   ```
 
 ### 方式二：手动安装
@@ -78,7 +78,7 @@
 
 ---
 
-# 脚本：豆包 & DeepSeek 聊天窗口适配（chat-layout）
+# 脚本：豆包 & DeepSeek 聊天窗口适配（AIchat-layout）
 
 让豆包和 DeepSeek 的聊天窗口、输入框自适应浏览器宽度，美化消息气泡，并提供浅色 / 暗色护眼豆绿配色。
 
@@ -116,7 +116,7 @@
 ```
 .
 ├── zhihu-typography.user.js   # 知乎排版脚本
-├── chat-layout.user.js        # 豆包 & DeepSeek 聊天窗口适配脚本
+├── AIchat-layout.user.js      # 豆包 & DeepSeek 聊天窗口适配脚本
 ├── icon.png                   # 脚本图标
 ├── README.md                  # 项目说明
 ├── CHANGELOG.md               # 更新记录

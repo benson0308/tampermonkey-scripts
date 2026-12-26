@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         豆包(doubao)&DeepSeek 聊天窗口适配浏览器宽度
 // @namespace    https://github.com/benson0308/tampermonkey-scripts
-// @version      1.3.0
+// @version      1.3.1
 // @description  让豆包和 DeepSeek 的聊天窗口、输入框自适应浏览器宽度，并提供浅色/暗色护眼豆绿配色。
 // @icon         https://img.remit.ee/i/m104V2J8MlrQ
 // @author       Benson
 // @homepageURL  https://github.com/benson0308/tampermonkey-scripts
 // @supportURL   https://github.com/benson0308/tampermonkey-scripts/issues
-// @downloadURL  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/chat-layout.user.js
-// @updateURL    https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/chat-layout.user.js
+// @downloadURL  https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/AIchat-layout.user.js
+// @updateURL    https://raw.githubusercontent.com/benson0308/tampermonkey-scripts/main/AIchat-layout.user.js
 // @match        https://www.doubao.com/*
 // @match        https://chat.deepseek.com/*
 // @grant        GM_addStyle
