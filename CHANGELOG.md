@@ -1,5 +1,18 @@
 # 更新日志
 
+## 2026-12-26
+
+### 豆包 & DeepSeek 聊天窗口适配（chat-layout）1.3.0
+
+- 脚本更名为 `chat-layout.user.js`，支持站扩展至 `chat.deepseek.com`
+- 豆包适配新版页面结构：聊天区宽度改由 `#chat-route-layout` 的 `--content-max-width` / `--chat-area-max-width` 控制
+- 助手消息气泡统一为豆绿配色，覆盖代码块、标题栏、行内代码、表格配色变量
+- 发送消息通过 MutationObserver 动态标记，右对齐且宽度随内容、最大 95%
+- 新增 DeepSeek 适配：消息列表宽度自适应，用户 / 助手气泡及代码块、表格豆绿配色
+- 新增暗色主题配色，跟随站点暗色模式自动切换
+- 更新脚本图标与 `icon.png`
+- `@downloadURL` / `@updateURL` 更新为 `chat-layout.user.js`
+
 ## 2026-12-25
 
 ### 知乎排版（zhihu-typography）1.0.0
